@@ -1,7 +1,7 @@
 name: x32control
 description: Behringer X32/M32 remote control over OSC/UDP.
 publish_to: "none"
-version: 0.1.0+1
+version: 0.2.0+2
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
